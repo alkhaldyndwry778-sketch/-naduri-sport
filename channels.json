@@ -1,4 +1,12 @@
 {
   "updated_at": "",
-  "channels": []
+  "channels": [
+    {
+      "name": "bein sports 5",
+      "package": "عامة",
+      "servers": {
+        "2": "https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein5-240p.m3u8"
+      }
+    }
+  ]
 }
