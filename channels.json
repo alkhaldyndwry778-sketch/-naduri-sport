@@ -7,6 +7,13 @@
       "servers": {
         "2": "https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein5-240p.m3u8"
       }
+    },
+    {
+      "name": "beIN Sports 3",
+      "package": "عامة",
+      "servers": {
+        "3": "https://live-tv-116849026166.europe-west1.run.app/api/korasport/stream/bein3-360p.m3u8"
+      }
     }
   ]
 }
